@@ -1,0 +1,90 @@
+#to check whether a number is even or odd
+'''
+a=int(input("Enter your no:"))
+if a%2==0:
+    print("Even")
+else:
+    print("Odd")
+
+#find the maximum of two numbers
+
+a=int(input("Enter your no:"))
+b=int(input("Enter your no:"))
+def num(a,b):
+    if a>b:
+        print("a is maximum no")
+    else:
+        print("b is minimum no")
+num(a,b)
+'''
+
+#Functions(for with return type)
+#1st method
+
+def car():
+ return "BMW"
+print(car())
+
+#2nd method
+'''
+def car():
+    return "BMW"
+a=car()
+print(a)
+'''
+a=10
+def car():
+    b=20
+    print(b)
+car()
+print(a)
+
+#with return type
+def car(a,b):
+    return a+b
+print(car(10,5))
+
+# 2.Default arguement(Without return type)
+
+def car(a=10,b=8):
+    print(a+b)
+car()
+
+def car(a=20,b=8):
+    return a+b
+print(car(10+8))
+car(20)
+'''
+def bike(*s):
+    for i in s:
+        print(i)
+bike("santo","55","coimbatore",6.5)
+
+'''
+def car(**s):
+    for i,j,in s.items():
+        print(i,"=",i)
+car(name="jude",age="18",address="cbe")
+
+#3
+def r(a):
+    pro=1
+    while a>0:
+        pro*=a
+        a-=1
+        print("factorial",pro)
+a=int(input("Enter a number:"))
+r(a)
+
+
+def car(*s):
+    return s
+print(s)
+car("santo","55","salem",4.5)
+
+
+
+
+
+
+
